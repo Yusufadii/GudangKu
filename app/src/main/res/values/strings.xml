@@ -1,3 +1,72 @@
 <resources>
     <string name="app_name">GudangKu</string>
+
+    <string name="splash_title">GUDANGKU</string>
+    <string name="splash_subtitle">Sistem Informasi Inventaris &amp; Stok</string>
+    <string name="splash_tagline">Kelola Aset Lebih Cepat &amp; Akurat</string>
+    <string name="splash_loading">Memuat…</string>
+
+    <string name="login_header">GUDANGKU</string>
+    <string name="login_subheader">Silakan login untuk melanjutkan</string>
+    <string name="label_username">Username</string>
+    <string name="hint_username">Masukkan username</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password">Masukkan password</string>
+    <string name="label_status">Status</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_reset">Reset</string>
+    <string name="login_to_register">Belum punya akun? Buat disini</string>
+    <string name="error_username_empty">Username tidak boleh kosong</string>
+    <string name="error_password_empty">Password tidak boleh kosong</string>
+    <string name="error_status_empty">Pilih status terlebih dahulu</string>
+    <string name="error_credentials">Username atau password salah</string>
+
+    <string name="register_header">REGISTER</string>
+    <string name="register_subheader">Buat akun baru untuk melanjutkan</string>
+    <string name="btn_register">Register</string>
+    <string name="register_to_login">Sudah punya akun? Masuk disini</string>
+
+    <string name="dashboard_title">Dashboard</string>
+    <string name="btn_logout">Logout</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_data_stok">Data Stok</string>
+    <string name="nav_profil">Profil</string>
+    <string name="welcome_prefix">Selamat datang,</string>
+    <string name="login_success_note">Anda berhasil login</string>
+    <string name="your_status">Status Anda</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_user">User</string>
+    <string name="badge_admin">Akses Penuh</string>
+    <string name="badge_user">Akses Terbatas</string>
+    <string name="access_info_title">Informasi Akses</string>
+    <string name="access_info_admin">Sebagai Admin, Anda dapat mengakses semua fitur pengelolaan stok pada aplikasi ini.</string>
+    <string name="access_info_user">Sebagai User, Anda hanya dapat melihat katalog dan mengajukan permintaan barang.</string>
+    <string name="features_label">Fitur yang tersedia</string>
+    <string name="footer_admin_title">Catatan untuk User</string>
+    <string name="footer_admin_desc">Beberapa fitur tidak dapat diakses oleh User. Hubungi Admin untuk informasi lebih lanjut.</string>
+    <string name="footer_user_title">Fitur Lainnya Dibatasi</string>
+    <string name="footer_user_desc">Beberapa fitur hanya dapat diakses oleh Admin. Hubungi Admin untuk informasi lebih lanjut.</string>
+    <string name="toast_open_feature">Membuka fitur: %s</string>
+
+    <string name="stock_title">Data Stok Barang</string>
+    <string name="stock_subtitle">Daftar stok barang di gudang GUDANGKU</string>
+    <string name="stock_status_aman">Aman</string>
+    <string name="stock_status_menipis">Menipis</string>
+    <string name="stock_status_habis">Habis</string>
+    <string name="stock_unit_format">Stok: %d unit</string>
+
+    <string name="profile_title">Profil Akun</string>
+    <string name="profile_subtitle">Detail akun, ringkasan izin akses, dan versi aplikasi.</string>
+    <string name="permission_title">Ringkasan Izin Akses</string>
+    <string name="permission_available">Tersedia</string>
+    <string name="permission_restricted">Dibatasi</string>
+    <string name="version_title">Versi Aplikasi</string>
+    <string name="version_value">GudangKu v1.0</string>
+    <string name="version_desc">Aplikasi Manajemen Inventaris &amp; Stok</string>
+q
+    <string-array name="status_array">
+        <item>Pilih status</item>
+        <item>Admin</item>
+        <item>User</item>
+    </string-array>
 </resources>
